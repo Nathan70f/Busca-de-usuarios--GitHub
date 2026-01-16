@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Busca de usuários GitHub — Template (HTML + CSS)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">GitHub User Search</h1>
+      <p class="tagline">API do GitHub — Procure usuários GitHub, veja avatar, nome e acesse o perfil público.</p>
+    </div>
+  </header>
+
+  <main class="container main">
+   
+    <section class="search-panel" aria-labelledby="search-heading">
+      <h2 id="search-heading" class="visually-hidden">Pesquisar usuário GitHub</h2>
+
+      <form id="search-form" class="search-form" role="search" aria-label="Pesquisar usuários no GitHub">
+        <label for="query" class="sr-label">Nome ou usuário</label>
+        <div class="input-row">
+          <input
+            id="query"
+            name="query"
+            type="search"
+            placeholder="Digite um usuário ou parte do nome (ex: octocat)"
+            autocomplete="off"
+            required
+            aria-required="true"
+          />
+          <button type="submit" aria-label="Buscar">Buscar</button>
+        </div>
+
+      
+        <div id="message" class="message" role="status" aria-live="polite" hidden></div>
+      </form>
+    </section>
+
+   
+    <section class="results" aria-labelledby="results-heading">
+      <h2 id="results-heading" class="results-title">Resultados</h2>
+
+    
+      <div id="loader" class="loader" role="status" aria-hidden="true" hidden>
+        <div class="spinner" aria-hidden="true"></div>
+        <span class="loader-text">Esperando comando...</span>
+      </div>
+     
+      <div id="users" class="users-grid" aria-live="polite"></div>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>Projeto de pratica de API, Async e JSON</small>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
